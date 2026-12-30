@@ -8,6 +8,14 @@ A desktop aquarium for Windows, with a freshwater and a saltwater tank. The plan
 
 It's a calm game to keep running in the background. A slow plant takes weeks.
 
+## Early days
+
+My own two tanks, still at the beginning:
+
+![My freshwater tank in its early days](pictures/early_freshwater.png)
+
+![My saltwater tank in its early days](pictures/early_saltwater.png)
+
 ## What you can do
 
 - Grow 45 freshwater plants, plus 40 corals, sea plants and other reef life.
