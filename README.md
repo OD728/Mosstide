@@ -16,13 +16,17 @@ My own two tanks, still at the beginning:
 
 ![My saltwater tank in its early days](pictures/early_saltwater.png)
 
-## What you can do
+## Features
 
-- Grow 45 freshwater plants, plus 40 corals, sea plants and other reef life.
-- Keep 34 kinds of small animals: snails, shrimp, insects and a few small fish.
-- Decorate with stones, wood, substrates and backdrops. A few decorations are just for fun.
-- Look after the light, food, fertiliser and algae. You earn coins in the game, and you can't buy anything with real money.
-- Read short facts about the species in the shop.
+- **Two tanks:** a freshwater and a saltwater tank, each with its own plants, animals and coins. Both keep living while you look at the other one.
+- **Real species:** 45 freshwater plants, 40 corals, sea plants and other reef life, and 34 kinds of animals, with short facts in the shop.
+- **Close to real time:** everything grows even while the game is closed. Light, CO2 and fertiliser make a difference.
+- **Tank care:** feed your animals and keep an eye on algae, nutrients and bacteria.
+- **Your own look:** several tank sizes, grounds, stones, wood, backdrops and lamps. Day and night follow your clock.
+- **Desktop mode:** a small tank on your desktop. The mouse wheel changes its size, and Ctrl + wheel zooms in.
+- **Calm sounds:** soft water sounds instead of music, with a volume slider.
+
+You earn coins in the game, and you can't buy anything with real money.
 
 ## Download and start
 
