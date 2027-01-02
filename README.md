@@ -34,7 +34,7 @@ You earn coins in the game, and you can't buy anything with real money.
 
 ## Download and start
 
-1. Download `Mosstide-1.1.0-windows.zip` from the [latest release](https://github.com/OD728/Mosstide/releases/latest).
+1. Download `Mosstide-1.1.0-windows.zip` from the [latest release](https://github.com/OD728/Mosstide/releases/latest) or from [itch.io](https://od728.itch.io/mosstide).
 2. Unpack the whole zip.
 3. Double-click `Mosstide.exe`. There's no installer.
 
