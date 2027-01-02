@@ -47,6 +47,7 @@ New to the game? The [wiki](https://github.com/OD728/Mosstide/wiki/How-to-play) 
 ## Good to know
 
 - You need 64-bit Windows and a graphics card with OpenGL 3.3. I tested it on Windows 11.
+- **Light on your PC:** the game needs about 220 to 300 MB of memory and up to about 370 MB of graphics memory. On my PC (Ryzen 7 7800X3D, RTX 4070 Ti) it uses less than 1% of the processor and about 1 to 6% of the graphics card. Slower PCs will show higher percentages.
 - Your tanks are saved on your PC in `%APPDATA%\Mosstide`. The game sends nothing to the internet.
 - I used real growth figures where I found some. The rest are estimates, and the game says so. Some things grow faster than in real life: slow plants up to 1.7 times, the marimo ball 3 times, and stony corals, the clam and a few other slow corals 4 times.
 - The source code is not public.
