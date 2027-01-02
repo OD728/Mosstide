@@ -2,9 +2,9 @@
 
 A desktop aquarium for Windows, with a freshwater and a saltwater tank. The plants, corals and animals are real species. They grow in close to real time, even while the game is closed.
 
-![Planted freshwater tank](pictures/freshwater.png)
+![Planted freshwater tank](pictures/freshwater_tank.png)
 
-![Saltwater tank with corals](pictures/saltwater.png)
+![Saltwater tank with corals](pictures/saltwater_tank.png)
 
 ![The shop, open on the right](pictures/shop.png)
 
